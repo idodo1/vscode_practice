@@ -8,3 +8,5 @@ p = ggplot(df, aes(x = Fare)) +
   labs(title = "Ticket fares", x = "Fare", y = "Count")
 ggsave("fare_hist.png", plot = p, width = 6, height = 4)
 print(mean(df$Age, na.rm = TRUE))
+# ido the king
+print(min(df$Age, na.rm = TRUE))
